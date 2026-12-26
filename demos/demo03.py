@@ -1,5 +1,6 @@
 #!/usr/bin/python
 # Copyright Jonathan Hartley 2013. BSD 3-Clause license, see LICENSE file.
+# SPDX-License-Identifier: BSD-3-Clause
 
 # Demonstrate the different behavior when autoreset is True and False.
 
